@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+          /* *{
+            border:1px solid black;
+         }  */
+          
+         body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-image: url("https://wallpaperaccess.com/full/1855020.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            
+        }
+          .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 8.9%;
+        }
+         .brand {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .links{
+         display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 700px;
+            margin-left: auto;
+            margin-right: 28px;
+        }
+          
+            .links a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+          
+          .links i {
+            font-size: 11px;
+            margin-left: 3px;
+        }
+          .buttons{
+
+           display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            width: 144px;
+            height: 47px;
+            background-color: #f45143;
+            border-radius: 30px;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+
+          }
+
+
+
+
+
+    form {
+            background-image:url("https://wallpaperaccess.com/full/1855020.jpg") ;   
+            color: white;   
+            font-family:fantasy;   
+            font-weight: 300;
+            width: 30%;
+            margin: auto;
+            margin-top: 50px;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .form-inputs {
+            margin: 15px;
+        }
+
+        .form-inputs a{
+            text-decoration: none;
+            color:rgb(255, 87, 34)
+        }
+        .form-inputs button{
+            width: 100%;
+            padding: 10px 10px;
+            border-radius: 50px;
+            border: none;
+            background-color:red;
+            color: white;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+
+        .input-fields {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 2px;
+        }
+
+        .input-fields input {
+            width: 80%;
+            margin-left: 5px;
+            flex: 1;
+            border: none;
+            outline: none
+        }
+
+        .input-fields i {
+            color:red;
+        }
+
+        .title {
+            text-align: center;
+                    }
+        .title p{
+            margin-top: -10px;
+            margin-bottom: 30px;
+        }           
+                         
+        
+        .gender
+            { margin-bottom: 5px;
+
+        }
+        footer{
+            text-align: center;
+            color:whitesmoke;
+          
+        }
+
+       footer span{
+            color:dark rgb(209, 11, 11);
+        }
+        .heart{
+            color:red;
+        }
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="brand">PAPER KIT 2 PRO</a>
+    <div class="links">
+        <a href="#">DOCUMENTATION</a>
+        <a href="#">COMPONENTS</a>
+        <a href="#">SECTIONS<i class="fa-solid fa-caret-down"></i></a>
+        <a href="#">EXAMPLES<i class="fa-solid fa-caret-down"></i></a>
+    </div>
+     <div class="buttons">       
+        
+        <i class="fa-solid fa-cart-plus"></i>
+    
+        <span>Buy Now</span>
+
+        </div>
+
+    </nav>
+
+
+
+       <form action="" class="form-container">
+        <div class="title">
+            <h2>Create Your Account</h2>
+            <p>Join us and get started today</p>
+        </div>
+
+        <div class="form-inputs">
+
+            <div>
+                <label for="name">Full Name</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Enter your full name" id="name">
+                </div>
+            </div>
+
+
+
+        </div>
+
+        <div class="form-inputs">
+
+            <div>
+                <label for="email">Email Address</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Enter your email" id="email" name="email">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="form-inputs">
+            <div>
+                <label for="password">Password</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Create your password" id="password">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+            <div>
+                <label for="cpassword">Confirm Password</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Confirm your password" id="cpassword">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+            <div class="gender"><label for="">Gender</label></div>
+
+            <input type="radio" id="male" name="gender">
+            <label for="">Male</label>
+
+
+            <input type="radio" id="female" name="gender">
+            <label for="">Female</label>
+
+            <input type="radio" id="other" name="gender">
+            <label for="">Other</label>
+
+
+
+
+
+        </div>
+
+        <div class="form-inputs">
+            <div>
+                <label for="dob">Date of Birth</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="text" placeholder="Select your date of birth" id="dob">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+
+            <div>
+                <label for="country">Country</label>
+                <div class="input-fields">
+                    <i class="fa-solid fa-globe"></i>
+                    <input type="text" placeholder="select your country"/><i class="fa-solid fa-caret-down"></i>
+        </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-inputs">
+            <div><input type="checkbox">I agree to the <a href="#">Terms of Services</a> and <a href="#">Privacy
+                    Policy</a></div>
+        </div>
+
+        <div class="form-inputs">
+            <button>REGISTER NOW</button><br>
+            <p align="center"> Already have an account? <a href="">LOGIN</a> </p>
+        </div>
+
+
+    </form>
+
+    <footer>
+        <h5>©2019,MADE WITH <span class="heart">❤︎</span> BY CREATIVE TIM</h5>
+    </footer>
+
+
+
+</body>
+</html>
